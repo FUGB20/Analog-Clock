@@ -1,0 +1,3 @@
+C:\Users\Dell\source\repos\Analog clock\x64\Release\raylib.dll
+C:\Users\Dell\source\repos\Analog clock\x64\Release\glfw3.dll
+C:\Users\Dell\source\repos\Analog clock\Analog clock\x64\Release\Analog c.A2077DCF.Up2Date
